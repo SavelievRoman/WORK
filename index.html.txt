@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+ <title>Document</title>
+</head>
+<body>
+ <h1>Привіт!</h1>
+ <p>Мене звати Савельєв Роман Олександрович</p>
+ <p>Я навчаюсь на факультеті "Історії міжнародних відносин за спеціальністю Середня Освіта історія, у
+групі6 6.0144-і</p>
+</body>
+</html>
